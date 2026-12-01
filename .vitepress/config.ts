@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { applySeo, productSite, sitemapItems } from './seo'
 
@@ -220,6 +221,15 @@ export default defineConfig({
   // The wasm plugins the sibling site needs are absent here: this site has no
   // live demo, because wickra-benchmark-wasm is not published yet.
   vite: {
+    resolve: {
+      // The home page's root as a <main> landmark (theme/HomeMain.vue).
+      alias: [
+        {
+          find: /^.*\/VPHome\.vue$/,
+          replacement: fileURLToPath(new URL('./theme/HomeMain.vue', import.meta.url)),
+        },
+      ],
+    },
     server: {
       fs: {
         allow: ['..'],
