@@ -14,3 +14,21 @@ Wickra Benchmark consumes the exact same `wickra-core` O(1) indicator kernels th
 ## Related
 
 - [Wickra](https://wickra.org): The core streaming-indicator library the engine is built on.
+
+## Pages
+
+- [Benchmarks](https://benchmark.wickra.org/benchmarks): measured cost, with the commands that reproduce it.
+- [About](https://benchmark.wickra.org/about): what it is, who it is for, how it is built.
+- [Wickra Benchmark for Rust](https://benchmark.wickra.org/api/rust): install line and a first example.
+- [Wickra Benchmark for Python](https://benchmark.wickra.org/api/python): install line and a first example.
+- [Wickra Benchmark for Node.js](https://benchmark.wickra.org/api/node): install line and a first example.
+- [Wickra Benchmark for WebAssembly](https://benchmark.wickra.org/api/wasm): install line and a first example.
+- [Wickra Benchmark for C and C++](https://benchmark.wickra.org/api/c): install line and a first example.
+- [Wickra Benchmark for C#](https://benchmark.wickra.org/api/csharp): install line and a first example.
+- [Wickra Benchmark for Go](https://benchmark.wickra.org/api/go): install line and a first example.
+- [Wickra Benchmark for Java](https://benchmark.wickra.org/api/java): install line and a first example.
+- [Wickra Benchmark for R](https://benchmark.wickra.org/api/r): install line and a first example.
+
+## Ecosystem
+
+- [Wickra ecosystem](https://wickra.org/llms.txt): the core library, its documentation and all products built on it.
