@@ -3,7 +3,7 @@
 The core itself. `run_case` and `run_suite` are the typed entry points; `Benchmark::command_json` is the same surface the other nine bindings forward verbatim.
 
 ```bash
-cargo add benchmark-core
+cargo add wickra-benchmark-core
 ```
 
 ```rust
