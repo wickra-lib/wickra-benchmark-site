@@ -29,7 +29,7 @@
   },
   {
     "alt": "crates.io",
-    "href": "https://crates.io/crates/wickra-benchmark",
+    "href": "https://crates.io/crates/wickra-benchmark-cli",
     "file": "/badges/crates.svg",
     "width": 119,
     "height": 20
