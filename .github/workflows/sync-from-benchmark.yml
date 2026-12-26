@@ -70,7 +70,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: wickra-lib/.github
-          ref: d683af6320d14973d311968842600b332b7d3e79
+          ref: 809fe92f7c7379839aa7b551ad5737a9cd12788d
           path: .wickra-org
           sparse-checkout: scripts/sync-counts.mjs
           sparse-checkout-cone-mode: false
