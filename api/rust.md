@@ -7,7 +7,7 @@ cargo add wickra-benchmark-core
 ```
 
 ```rust
-use benchmark_core::{run_case, BenchmarkCase, load_candles};
+use wickra_benchmark_core::{run_case, BenchmarkCase, load_candles};
 use std::path::Path;
 
 let case = BenchmarkCase::from_json(&std::fs::read_to_string("cases/sma-crossover-01.json")?)?;
