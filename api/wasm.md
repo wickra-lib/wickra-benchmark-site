@@ -3,13 +3,12 @@
 The same core compiled to WASM, so a case can be recomputed in a browser with no backend and nothing uploaded. The surface matches the Node binding's method for method.
 
 ```bash
-npm install wickra-benchmark-wasm
+npm install wickra-benchmark-wasm    # a build for bundlers, ready on import
+# without a bundler, from the repository: wasm-pack build bindings/wasm --target web
 ```
 
 ```javascript
-import init, { Benchmark, version } from "wickra-benchmark-wasm";
-
-await init();
+import { Benchmark, version } from "wickra-benchmark-wasm";
 
 const bench = new Benchmark();
 const result = JSON.parse(
