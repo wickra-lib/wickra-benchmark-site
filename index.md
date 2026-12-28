@@ -1,15 +1,17 @@
 ---
 layout: home
-title: Wickra Benchmark — recompute a backtest and confirm it byte-for-byte
+title: "Wickra Benchmark — reproducible, golden-verified backtests"
 titleTemplate: false
 
 hero:
-  name: "Wickra Benchmark"
+  name: "Wickra Benchmark "
   text: "Recompute it. Don't trust it."
   tagline: "A curated, hash-pinned suite of (strategy, dataset, expected report) cases. Run one and it either reproduces the frozen report byte-for-byte, in ten languages, or the build goes red."
   image:
     src: /wickra-mark.svg
     alt: Wickra Benchmark
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
@@ -46,7 +48,7 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-benchmark' },
   { label: 'Node',   lang: 'bash', code: 'npm install wickra-benchmark' },
-  { label: 'Rust',   lang: 'bash', code: 'cargo add benchmark-core' },
+  { label: 'Rust',   lang: 'bash', code: 'cargo add wickra-benchmark-core' },
   { label: 'WASM',   lang: 'bash', code: 'npm install wickra-benchmark-wasm' },
   { label: 'C',      lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-benchmark/releases' },
   { label: 'C#',     lang: 'bash', code: 'dotnet add package Wickra.Benchmark' },

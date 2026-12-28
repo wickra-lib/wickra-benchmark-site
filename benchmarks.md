@@ -3,7 +3,7 @@ title: Benchmarks
 description: How fast wickra-benchmark recomputes and verifies a suite of cases, measured with criterion and reproducible on your own hardware.
 ---
 
-# Benchmarks
+# How fast Wickra Benchmark recomputes a suite
 
 These measure **reproducibility throughput** — how quickly a suite of cases can
 be recomputed, canonicalized, hashed and compared. They are not a cross-engine

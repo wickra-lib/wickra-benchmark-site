@@ -3,11 +3,11 @@
 The core itself. `run_case` and `run_suite` are the typed entry points; `Benchmark::command_json` is the same surface the other nine bindings forward verbatim.
 
 ```bash
-cargo add benchmark-core
+cargo add wickra-benchmark-core
 ```
 
 ```rust
-use benchmark_core::{run_case, BenchmarkCase, load_candles};
+use wickra_benchmark_core::{run_case, BenchmarkCase, load_candles};
 use std::path::Path;
 
 let case = BenchmarkCase::from_json(&std::fs::read_to_string("cases/sma-crossover-01.json")?)?;
